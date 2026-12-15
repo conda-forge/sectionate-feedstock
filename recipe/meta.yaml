@@ -1,5 +1,5 @@
 {% set name = "sectionate" %}
-{% set version = "0.3.5" %}
+{% set version = "0.3.6" %}
 {% set python_min = "3.11" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/s/sectionate/sectionate-{{ version }}.tar.gz
-  sha256: 1f8062b775cad27a1aa53ff4642b260bdccf1096db1324b267905a23c54e4b31
+  sha256: c03ea74b7019e5a8f2d2ee7506136b5db6f290e2eaac83bd04a8d362d8bc79c2
 
 build:
   noarch: python
